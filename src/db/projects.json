@@ -74,7 +74,8 @@
         "dates": "Sep 24 to Oct 24",
         "tag": [
             "Game Development",
-            "Digital Art"
+            "Digital Art",
+            "Storytelling"
         ],
         "synopsis": "Awarded 1st Place Advanced Team @ SUTD Mindsports Game Jam 2024. A space-themed point-and-click exploration game, where you play as a human researcher cataloguing certain species of interests across the universe, made using Godot.",
         "description": "Blank Space is a space-themed point-and-click exploration game, where you play as a human researcher cataloguing certain species of interests across the universe. This was made during a one-week game jam for the theme 'Space', and creatively applies the theme in gameplay through the use of negative space, the 'space' key, the space art and story themes.\n\nThe team was awarded 1st Place Advanced Team at SUTD Mindsports Game Jam 2024 for their efforts.",
@@ -150,7 +151,7 @@
         "name": "Lyf",
         "dates": "May 22 to Jun 22",
         "tag": [
-            "Mixed Reality",
+            "Extended Reality",
             "3D Modelling",
             "Digital Art"
         ],
@@ -185,11 +186,11 @@
         "tag": [
             "Software Engineering",
             "Game Development",
-            "Mixed Reality"
+            "Extended Reality"
         ],
-        "synopsis": "Made during an internship @ Digital Dream Singapore. An interactive book projection connected to a Mixed Reality (MR) Room, detecting human interactions and page markers using computer vision to recreate immersive games and scenes in Unity.",
-        "description": "iFlip is an interactive book projection connected to a Mixed Reality (MR) Room, detecting human interactions and page markers on the book using computer vision to affect immersive games and scenes in the MR Room. The goal of the project was to tell immersive stories, where players could be transported into story scenes and interact with the story themselves.\n\nThis project was made during an internship at Digital Dream Singapore, and is property of Digital Dream Singapore.",
-        "process": "This project underwent multiple phases of proof-of-concepts, as I worked to develop a reliable Image detection inside the MR room, eventually landing on the use of computer vision in Python for both Image detection and gesture hand detection. Due to the difficulty of adjusting to different lightings based on the game content in unity, most of my efforts went into adjusting the values in Python to make the detection accurate.\n\nThe story chosen to display this technology was a twisted version of the little match girl, to explore how an immersive story medium can invoke deeper emotions in players. Each page of the story was tied to an interactive scene in the mixed reality room, putting the players in her position in this re-imagined classic tale.\n\nThe sound was sourced from Freesound, and the art for this project was made by me and in collaboration with another artist intern.",
+        "synopsis": "Made during an internship @ Digital Dream Singapore. An interactive book projection connected to a Extended Reality (MR) Room, detecting human interactions and page markers using computer vision to recreate immersive games and scenes in Unity.",
+        "description": "iFlip is an interactive book projection connected to a Extended Reality (MR) Room, detecting human interactions and page markers on the book using computer vision to affect immersive games and scenes in the MR Room. The goal of the project was to tell immersive stories, where players could be transported into story scenes and interact with the story themselves.\n\nThis project was made during an internship at Digital Dream Singapore, and is property of Digital Dream Singapore.",
+        "process": "This project underwent multiple phases of proof-of-concepts, as I worked to develop a reliable Image detection inside the MR room, eventually landing on the use of computer vision in Python for both Image detection and gesture hand detection. Due to the difficulty of adjusting to different lightings based on the game content in unity, most of my efforts went into adjusting the values in Python to make the detection accurate.\n\nThe story chosen to display this technology was a twisted version of the little match girl, to explore how an immersive story medium can invoke deeper emotions in players. Each page of the story was tied to an interactive scene in the Extended Reality room, putting the players in her position in this re-imagined classic tale.\n\nThe sound was sourced from Freesound, and the art for this project was made by me and in collaboration with another artist intern.",
         "tech": [
             "Unity",
             "CV",
@@ -207,6 +208,43 @@
             }
         ],
         "link": "https://www.digitaldream.com.sg/"
+    },
+    {
+        "id": "On-Guard",
+        "name": "OnGuard",
+        "dates": "Sep 26 to Dec 26",
+        "tag": [
+            "Extended Reality",
+            "Game Development",
+            "3D Modelling"
+        ],
+        "synopsis": "A VR self-defence training simulation sandbox, which evaluates and trains users in reaction speed and technique using pose-tracking and performance grading, made using Unity.",
+        "description": "OnGuard is a VR self-defence training simulation sandbox, which evaluates and trains users in reaction speed and technique using pose-tracking and performance grading. Users can select the map, difficulty and weapon of their enemy in a menu scene, before entering the training simulation of their choice to practice self-defense with the enemy AI.\n\nThis individual project was made using Unity for the Meta Quest 3 Headset, and presented during the Extended Reality course in Singapore University of Technology and Design.",
+        "process": "For this project, I went through 5 stages in my approach, beginning with the ideation phase to land on the idea of using VR as a medium for home-training self-defense. I then focused on developing the necessary components written in my component diagram, including an immersive 3D avatar and smart enemy AI. Once I had the basic components complete, I scripted the different systems to work in tandem with collision detection and an overall game manager, within the grey-boxed scenes, to get a feel for how the game would look in VR.\n\nWith a minimum viable product complete, I modelled some necessary 3D models such as the ticketing booth in Maya, while sourcing for others on Sketchfab. Using the grey-boxed scenes as a guideline, I decorated the game levels with the assets and realistic lighting to improve the immersivity of the scene.\n\nFinally, I went through multiple rounds of playtesting and refinement to ensure that the performance grading was fair and that actions were supplemented with appropriate sound effects and visuals to facilitate learning and muscle memory.",
+        "tech": [
+            "Unity",
+            "Maya",
+            "Meta Quest 3"
+        ],
+        "media": [
+            {
+                "type": "image",
+                "url": "/media/OnGuard/HeroImage.png"
+            },
+            {
+                "type": "youtube",
+                "url": "InsWOKsDK9I"
+            },
+            {
+                "type": "image",
+                "url": "/media/OnGuard/Approach.png"
+            },
+            {
+                "type": "image",
+                "url": "/media/OnGuard/ComponentDiagram.png"
+            }
+        ],
+        "link": "https://github.com/FauxCrow/OnGuard"
     },
     {
         "id": "Stack-Overflow",
@@ -243,6 +281,33 @@
             }
         ],
         "link": "https://github.com/FauxCrow/FPGA-Arcade-Game"
+    },
+    {
+        "id": "Stepping-Stones",
+        "name": "Stepping Stones",
+        "dates": "Sep 26 to Dec 26",
+        "tag": [
+            "Game Development",
+            "Storytelling"
+        ],
+        "synopsis": "An experimental worldbuilding game project, focused on exploring the natural progression of governmental control in a world controlled by hyper-individualism and growing apathy in the name of public safety.",
+        "description": "Stepping Stones is an experimental worldbuilding game project, focused on exploring the natural progression of governmental control in a world controlled by hyper-individualism and growing apathy in the name of public safety. You play as a jaded office worker returning home at night through a temporarily-owned path, as dictated by those in power, and must follow the scripted path without letting your gaze wander or steps falter.\n\nThis project was showcased during the Worldbuilding Final Presentation Showcase in Singapore University of Technology and Design.",
+        "process": "For this project, I wanted to speculate on a world that took the current trends of hyper-individualism and apathy towards worldly conflict in the direction of overbearing external control. The purpose was to warn against division as a response to conflict, in fear of allowing for intervention in ways that contradict the freedom of living for the masses.\n\nThrough speculation, I landed on the idea of space as a source of conflict, seen through the lens of wars drawn over territory lines. Where public safety gets compromised, I imagined that societies with high trust in technology and high social conformity such as Singapore would evolve new technologies to ensure that disputes over space cannot arise. Through those lens, having space become a temporary loaned resource, as an extension of surveillance tools that can track your pathing, would ensure that individuals would know how to act in public places. Naturally, such a world would only serve to divide the people more, and eventually become a tool that wants people to turn a blind eye to any state crimes that may occur around them, hence the warning system that flares up if you take too long on your route or start to look at others around you.\n\nThe project was created using Unity, set in the Demo City Asset Pack by Versatile Studio. Animation poses were sourced from Mixamo, but all pathing and shader decals were scripted by hand.",
+        "tech": [
+            "Unity",
+            "Mixamo"
+        ],
+        "media": [
+            {
+                "type": "image",
+                "url": "/media/SteppingStones/HeroImage.png"
+            },
+            {
+                "type": "image",
+                "url": "/media/SteppingStones/Synopsis.png"
+            }
+        ],
+        "link": "https://fauxcrow.itch.io/stepping-stones"
     },
     {
         "id": "Befrienders-Circle",
@@ -323,7 +388,8 @@
         "name": "Simulated Reality",
         "dates": "Oct 24 to Nov 24",
         "tag": [
-            "3D Modelling"
+            "3D Modelling",
+            "Storytelling"
         ],
         "synopsis": "A perspective study of my university life through the medium of 3D Modelling, focusing on the focal point of daily life from estate to room to object, and the surreal feelings of living in repeated cycles of days like in a simulation.",
         "description": "Simulated Reality is a glimpse into the real life of myself as a university student, where the whole world seems to boil down into a singular room down to a singular tool used for all my work. It is a nod towards the life of most college students, and represents the mundanity of college life, where the repetitive days start to feel like a simulation game with someone else controlling your moves.\n\nFrom an outsider's perspective, you can first observe the whole estate and its features, then notice the location marker above the HDB block indicating where my avatar resides. Next, you can catch a glimpse into the messy room where she rests with a tired plumbob above her head, a nod to the Sims games and a playful twist on the fatigue a college student usually experiences. Finally, you can look into the mechanics behind the object driving her moves, and the reason for her exhaustion, with an exploded view of each part that makes a mouse work.",
@@ -351,6 +417,40 @@
             }
         ],
         "link": ""
+    },
+    {
+        "id": "Kaki-Corner",
+        "name": "Kaki Corner",
+        "dates": "Sep 26 to Dec 26",
+        "tag": [
+            "Software Engineering",
+            "UI/UX",
+            "Prototyping"
+        ],
+        "synopsis": "A one-stop community-driven activity app, designed to support older adults in interacting with their community independently, primarily for hosting or joining social events tailored to an older adult’s schedule and interests.",
+        "description": "Kaki Corner is a one-stop community-driven activity app, designed to support older adults in interacting with their community independently. It is a mobile app designed primarily for hosting or joining social events tailored to an older adult’s interests, schedule and location, as well as personal needs such as language and accessibility. The app is supported by an accompanying public dashboard displayed at community centres showing upcoming events for the week, allowing non-app users to learn about KakiCorner and its events as well.\n\nThe project was showcased during the User Interface Design and Implementation Final Presentation Showcase in Singapore University of Technology and Design.",
+        "process": "For this project, we followed the standard prototyping iterations in order to build a product that addresses our core user needs, starting with observations in older Singapore estates to discover user values and goals. Here, we discovered that older adults  who are willing and able to attend social events within their neighbourhood struggle with timing and location of current events due to their busy schedules. Having a problem in mind, we brainstormed on our solution of empowering elderly to find and host their own activities according to their own time, researching existing interfaces to discover the necessary features and design philosophies to adopt.\n\nI helped work out the first paper prototype using interchangeable components and testing the features we planned to include, before testing it with a focus group of experts. Through testing, we discovered that our button-focused user interface was a success, but some accessibility features such as search or filter was missing.\n\nNext, I worked on developing half of the features required in the application using React and Tailwind CSS, including the chat features, event details, and accessibility features such as help tutorials and language translation. Through two rounds of iterative testing and refinement, one being a web experiment on older adults, we discovered that our app was both useful and intuitive for most users, though future testing in real-world application would be required to ensure that it addresses the initial user values and goals discovered during observation.",
+        "tech": [
+            "React",
+            "Tailwind CSS",
+            "Figma",
+            "Github"
+        ],
+        "media": [
+            {
+                "type": "image",
+                "url": "/media/KakiCorner/HeroImage.png"
+            },
+            {
+                "type": "youtube",
+                "url": "jigLgTNlgDo"
+            },
+            {
+                "type": "image",
+                "url": "/media/KakiCorner/NavDiagram.png"
+            }
+        ],
+        "link": "https://fauxcrow.github.io/KakiCorner/#/"
     },
     {
         "id": "Icarus",

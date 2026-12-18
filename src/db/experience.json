@@ -1,5 +1,10 @@
 [
     {
+        "dates": "Jun 2026 - Sep 2026",
+        "title": "Aviation Virtual - Unity Developer Intern",
+        "experience": "During this 3 month internship, my primary role was to refine and develop 6 PC and VR training simulations using Unity and Meta Quest 3, focused on real-world applications. I also bug-fixed legacy script assets with new dynamic features for ease of use in future simulations, as well as communicated with clients to ensure quality in the application testing phase."
+    },
+    {
         "dates": "Sep 2025 - Dec 2025",
         "title": "SBS Transit - IT Intern",
         "experience": "In a period of 4 months, I worked under the IT department at SBS Transit to develop and implement PDF export functions in .NET Core using Syncfusion for an internal ASP.NET application. I also liased with the HR Team to design and develop an internal E-Card Application using ASP.NET and React, with an SQL database, to streamline the process of sending and uploading event cards. Through this design process, I prototyped the UI/UX using Figma to communicate clearly with the client and make necessary changes based on feedback."
@@ -15,3 +20,4 @@
         "experience": "During my 6 month internship, I worked on creating multiple interactive games for a Mixed Reality (MR) room using Unity game engine and Adobe Photoshop for assets, including a Hansel-and-Gretel-inspired escape room and a Christmas-themed activity. For my main project, I developed iFlip, an interactive book projection connected to the MR Room using computer vision and Unity, inspired by the story of the Little Match Girl. Finally, I worked with APSN clients to develop immersive experiences that teach every-day social skills to people with mental disabilities."
     }
 ]
+

@@ -14,8 +14,9 @@ const roles = [
   { title: "UI/UX", top: "27%", left: "30%" },
   { title: "Software Engineering", top: "52%", left: "5%" },
   { title: "Game Development", top: "47%", left: "70%" },
-  { title: "Mixed Reality", top: "67%", left: "55%" },
+  { title: "Extended Reality", top: "67%", left: "55%" },
   { title: "Prototyping", top: "82%", left: "24%" },
+  { title: "Storytelling", top: "24%", left: "89%" }
 ];
 
 function App() {
